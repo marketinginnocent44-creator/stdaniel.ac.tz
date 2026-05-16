@@ -1,0 +1,1 @@
+                        <p style="color: #475569; line-height: 1.7;">Fill out the application form either <strong>online</strong> through our portal or <strong>physically</strong> by downloading and printing the form. We provide in-person submission at our admissions office in Singida.</p>

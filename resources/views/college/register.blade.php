@@ -1,0 +1,1 @@
+                            <p style="color: #475569; margin-bottom: 40px; line-height: 1.6;">Your information has been received. To complete your admission, please download your pre-filled form below, sign it, and bring it to our admission office where we provide enrollment services.</p>

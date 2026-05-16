@@ -1,0 +1,31 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('governing_council_decisions', function (Blueprint $table) {
+            $table->id();
+            $table->date('meeting_date');
+            $table->string('agenda_title');
+            $table->text('decision_summary');
+            $table->enum('status', ['Approved', 'Pending', 'Clarification Requested'])->default('Pending');
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('governing_council_decisions');
+    }
+};
