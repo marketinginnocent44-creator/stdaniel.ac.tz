@@ -16,6 +16,13 @@ class StaffSeeder extends Seeder
     {
         $staff = [
             [
+                'name' => 'Super Admin',
+                'email' => 'superadmin@stdaniel.ac.tz',
+                'password' => Hash::make('password123'),
+                'role' => 'admin',
+                'is_active' => true,
+            ],
+            [
                 'name' => 'Admin User',
                 'email' => 'admin@stdaniel.ac.tz',
                 'password' => Hash::make('password123'),
@@ -44,10 +51,17 @@ class StaffSeeder extends Seeder
                 'is_active' => true,
             ],
             [
+                'name' => 'Bursar Office',
+                'email' => 'bursar@stdaniel.ac.tz',
+                'password' => Hash::make('password123'),
+                'role' => 'bursar',
+                'is_active' => true,
+            ],
+            [
                 'name' => 'Examination Office',
                 'email' => 'examination@stdaniel.ac.tz',
                 'password' => Hash::make('password123'),
-                'role' => 'examination',
+                'role' => 'examination_officer',
                 'is_active' => true,
             ],
             [
@@ -62,6 +76,48 @@ class StaffSeeder extends Seeder
                 'email' => 'staff@stdaniel.ac.tz',
                 'password' => Hash::make('password123'),
                 'role' => 'staff',
+                'is_active' => true,
+            ],
+            [
+                'name' => 'Chancellor Office',
+                'email' => 'chancellor@stdaniel.ac.tz',
+                'password' => Hash::make('password123'),
+                'role' => 'chancellor',
+                'is_active' => true,
+            ],
+            [
+                'name' => 'Vice Chancellor',
+                'email' => 'vicechancellor@stdaniel.ac.tz',
+                'password' => Hash::make('password123'),
+                'role' => 'vice_chancellor',
+                'is_active' => true,
+            ],
+            [
+                'name' => 'Hostel Warden',
+                'email' => 'warden@stdaniel.ac.tz',
+                'password' => Hash::make('password123'),
+                'role' => 'warden',
+                'is_active' => true,
+            ],
+            [
+                'name' => 'Workshop Manager',
+                'email' => 'workshop@stdaniel.ac.tz',
+                'password' => Hash::make('password123'),
+                'role' => 'workshop',
+                'is_active' => true,
+            ],
+            [
+                'name' => 'Computer Lab Tech',
+                'email' => 'computerlab@stdaniel.ac.tz',
+                'password' => Hash::make('password123'),
+                'role' => 'computer_lab',
+                'is_active' => true,
+            ],
+            [
+                'name' => 'Teacher',
+                'email' => 'teacher@stdaniel.ac.tz',
+                'password' => Hash::make('password123'),
+                'role' => 'teacher',
                 'is_active' => true,
             ],
         ];
